@@ -1,0 +1,13 @@
+names:
+- arranhao
+- bom
+- corte
+- deformacao
+- rasgo
+nc: 5
+test: /content/gdrive/MyDrive/Doutorado/Disciplinas/TRV410001 - Visao Computacional/Trabalho
+  VC/DS - Inspecao Couro/test/images
+train: /content/gdrive/MyDrive/Doutorado/Disciplinas/TRV410001 - Visao Computacional/Trabalho
+  VC/DS - Inspecao Couro/train/images
+val: /content/gdrive/MyDrive/Doutorado/Disciplinas/TRV410001 - Visao Computacional/Trabalho
+  VC/DS - Inspecao Couro/valid/images

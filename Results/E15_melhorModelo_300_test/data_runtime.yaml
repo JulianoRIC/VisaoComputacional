@@ -1,0 +1,10 @@
+train: /lapix/privado/juliano/Dataset/train/images
+val: /lapix/privado/juliano/Dataset/valid/images
+test: /lapix/privado/juliano/Dataset/test/images
+nc: 5
+names:
+- arranhao
+- bom
+- corte
+- deformacao
+- rasgo
